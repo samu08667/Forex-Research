@@ -1,6 +1,6 @@
 > **Documento storico.** Sono le istruzioni con cui gli agenti hanno lavorato nel repository privato originale. Il
 > progetto è chiuso: ticket, dataset e archivio non fanno parte di questa copia, quindi le procedure che li usano non
-> si possono eseguire qui. Per i controlli disponibili vedi `README.md`.
+> si possono eseguire qui.
 
 ## Agent skills
 

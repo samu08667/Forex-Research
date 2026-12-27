@@ -399,7 +399,7 @@ The December review's estimate of roughly 1,000 trades used a dispersion of abou
 
 ## 6. Publication scope
 
-> **Status of this section.** This was the plan as of 22 December 2026. The original repository was later closed without a separate data backup. This copy starts a new Git history instead of sanitizing the old one. The [README](../../README.md) lists what it leaves out.
+> **Status of this section.** This was the plan as of 22 December 2026. The original repository was later closed without a separate data backup. This copy starts a new Git history instead of sanitizing the old one. It leaves out the market data, the original commits and tickets, and most of the work plans.
 
 1. Complete all ten issues in the private repository. Write the final English report, separating the original decisions from the exploratory findings. Preserve the original S0 through S32 reconciliation.
 2. Back up the original repository with the additional analyses, tests and report. Verify the backup and retain the original commit history and GitHub discussions privately.
