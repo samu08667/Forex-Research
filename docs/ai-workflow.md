@@ -2,14 +2,6 @@
 
 I am not a programmer. I used AI agents to write the code, the tests and the technical documentation for this experiment. This page explains how the work was divided and where to find real examples. Most of the linked files are in Italian and are kept as historical documents. The [English guide](en/index.md) translates or summarizes the main ones.
 
-## Who did what
-
-| Me | AI agents |
-|---|---|
-| Chose the question and the goals | Proposed methods and explained alternatives |
-| Approved or changed each plan | Wrote the plans, the code and the tests |
-| Decided on open rules and disputed findings | Reviewed the code and checked each other's findings |
-
 I followed the logic of the experiment, but I did not read the code. The tests and reviews reduce the risk of errors. They do not replace an independent human review.
 
 ## From ticket to result

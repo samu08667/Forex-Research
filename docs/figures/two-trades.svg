@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="445" viewBox="0 0 1080 445" role="img" aria-labelledby="tit desc">
+  <title id="tit">Two trades that reached the four-hour time limit</title>
+  <desc id="desc">Hypothetical examples. The exchange rate starts at 1.1000 and stays between 1.0980 and 1.1020 for four hours. At 2 p.m. it reaches 1.1010 in the first example and 1.0995 in the second. With costs of 2 pips, the net results are a gain of 8 pips and a loss of 7 pips.</desc>
+  <rect width="1080" height="445" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#172f45">
+    <g font-size="22" text-anchor="end">
+      <text x="94" y="92">1.1020</text>
+      <text x="94" y="212">1.1000</text>
+      <text x="94" y="332">1.0980</text>
+    </g>
+    <g transform="translate(115 0)">
+      <text x="212.5" y="45" font-size="26" font-weight="600" text-anchor="middle" fill="#007967">First trade, +8 pips net</text>
+      <rect x="0" y="84" width="425" height="240" fill="#f3f6f9"/>
+      <path d="M0 84H425 M0 324H425" stroke="#698094" stroke-width="2.2" stroke-dasharray="8 5"/>
+      <path d="M0 204H425 M0 84V324 M425 84V324" stroke="#bac8d3" stroke-width="1.5"/>
+      <path d="M0 192H425" stroke="#315ea2" stroke-width="2.8" stroke-dasharray="4 5"/>
+      <polyline points="0,204 15,188 32,218 49,224 63,204 81,214 102,178 120,191 140,151 151,158 168,141 181,146 206,114 218,138 231,126 248,164 266,155 280,174 300,152 321,161 339,136 352,147 373,127 388,151 406,137 425,144" fill="none" stroke="#007967" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="204" r="5" fill="#172f45"/>
+      <circle cx="425" cy="144" r="8" fill="#007967" stroke="white" stroke-width="2"/>
+      <text x="424" y="115" font-size="23" font-weight="600" text-anchor="end" fill="#007967">1.1010</text>
+      <g font-size="22" fill="#435a70">
+        <text y="362">10 a.m.</text>
+        <text x="425" y="362" text-anchor="end">2 p.m.</text>
+      </g>
+    </g>
+    <g transform="translate(618 0)">
+      <text x="212.5" y="45" font-size="26" font-weight="600" text-anchor="middle" fill="#b4492a">Second trade, −7 pips net</text>
+      <rect x="0" y="84" width="425" height="240" fill="#f3f6f9"/>
+      <path d="M0 84H425 M0 324H425" stroke="#698094" stroke-width="2.2" stroke-dasharray="8 5"/>
+      <path d="M0 204H425 M0 84V324 M425 84V324" stroke="#bac8d3" stroke-width="1.5"/>
+      <path d="M0 192H425" stroke="#315ea2" stroke-width="2.8" stroke-dasharray="4 5"/>
+      <polyline points="0,204 16,215 30,193 53,220 74,205 93,245 107,237 122,248 141,212 153,227 174,186 190,198 202,169 220,184 244,142 260,175 278,166 297,197 312,184 326,213 340,202 360,246 377,234 393,258 406,243 425,234" fill="none" stroke="#b4492a" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="204" r="5" fill="#172f45"/>
+      <circle cx="425" cy="234" r="8" fill="#b4492a" stroke="white" stroke-width="2"/>
+      <text x="424" y="291" font-size="23" font-weight="600" text-anchor="end" fill="#b4492a">1.0995</text>
+      <g font-size="22" fill="#435a70">
+        <text y="362">10 a.m.</text>
+        <text x="425" y="362" text-anchor="end">2 p.m.</text>
+      </g>
+    </g>
+    <path d="M295 409H357" stroke="#315ea2" stroke-width="3" stroke-dasharray="4 5"/>
+    <text x="372" y="416" fill="#315ea2" font-size="23">Break-even at 1.1002 with costs of 2 pips</text>
+  </g>
+</svg>
