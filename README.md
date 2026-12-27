@@ -83,7 +83,7 @@ There's one question in particular I'd want it to answer.
 
 > Suppose everything works as planned. Can you give me an example where I get to the end of the project and still can't answer the question I started with?
 
-**How one project taught me to use AI better** — Read the full story of how I worked with AI agents, the mistakes I made and what I'd do differently. *(Public link pending.)*
+**[How one project taught me to use AI better](https://medium.com/@salutini.samuele/how-one-project-taught-me-to-use-ai-better-85b695059564)** — Read the full story of how I worked with AI agents, the mistakes I made and what I'd do differently.
 
 ## Project status and reproducibility
 
