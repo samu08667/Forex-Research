@@ -9,7 +9,7 @@
 | Prezzo mid | Mid price | Average of the bid and ask in the same quote |
 | Segnale | Signal | An eligible 15-minute close for which the models produce probabilities |
 | Soglia | Barrier | One of the two price levels fixed at the signal |
-| Esito della tripla barriera | Triple-barrier outcome | Upper level first, lower level first, or neither before expiry |
+| Esito della tripla barriera | Triple-barrier outcome | Upper level first, lower level first, or neither by expiry. A touch exactly at expiry counts. |
 | Primo tocco | First touch | First quote at which the mid price reaches a barrier |
 | Scadenza | Expiry | End of the four-hour window without a touch |
 | Escursione massima | Maximum excursion | Largest distance from the starting mid price within a window |
@@ -27,7 +27,7 @@
 | Addestramento crescente | Expanding training set | All earlier signals whose outcome was already known |
 | Candidato | Candidate | The one version of each model family entered in the ranking |
 | Candidato secondario | Secondary candidate | A trend version declared before the test for comparison only |
-| Confronto appaiato | Paired comparison | Difference between two forecasts on the same signals |
+| Confronto appaiato | Paired comparison | Difference between two forecasters' Brier scores for each signal, with equal weight for every signal |
 | Confronto retrospettivo | Retrospective comparison | A comparison chosen after the test results were known, or read in a way not planned in advance |
 | Ricampionamento a blocchi | Block resampling | Drawing whole groups of weeks to estimate uncertainty |
 
@@ -52,7 +52,7 @@
 |---|---|---|
 | Riconciliazione | Reconciliation | The ordered checks S0 to S32, which compare calculated values with expected ones |
 | Storico al segnale | History at the signal | Only the data available before the signal |
-| Riproduzione al segnale | Replay at the signal | Recalculating a decision with only that data and comparing it with the full run |
+| Riproduzione al segnale | Replay at the signal | The replay reconstructs the decision using price history up to the signal, then checks entry on the first available quote. It reuses the historical calendar, including exceptions determined later. |
 | Discrepanza | Discrepancy | A replayed value that differs from the full run |
 | Guardia | Guard test | A test that enforces a rule across the whole codebase |
 | Verifica di chiusura | Closing check | The checks a ticket had to pass before it was closed |

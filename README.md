@@ -73,9 +73,9 @@ I also made mistakes. I gave the agents too much freedom over the software archi
 
 Perhaps my biggest mistake was realizing too late that I'd asked the models a question that only partly addressed my original goal.
 
-![Two hypothetical trades with the same classification but different financial results](docs/figures/two-trades.svg)
+![Two hypothetical purchases of EUR/USD. Both trades expire without hitting a threshold. The first gains 8 pips after costs and the second loses 7.](docs/figures/two-trades.svg)
 
-In both hypothetical examples, the price stays between the thresholds for four hours. One trade makes money and the other loses money. For training purposes, I'd given them the same label.
+In both examples, I buy EUR/USD at 1.1000. The price stays between the thresholds for four hours. One trade makes money and the other loses money. For training purposes, I'd given them the same label.
 
 If I were starting over today, I'd ask another agent to challenge my reasoning before writing any code.
 

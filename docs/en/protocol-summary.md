@@ -87,7 +87,7 @@ The intervals come from 10,000 resamples of weekly or longer blocks. Keeping nea
 
 ## Missing or uncertain data
 
-- If an input or a level cannot be reconstructed, the signal is excluded for every model and benchmark.
+- For evaluation, all models and benchmarks use the same signals. If a required input or barrier is missing, the signal is excluded from the comparison. During training, only the trend versions excluded the [124 examples without a daily trend](../adr/0002-indicatori-e-fascia-oraria.md#decisioni). The base versions and benchmarks kept them.
 - If a gap hides which level was reached first, the outcome is marked as unknown and left out of training and scoring.
 - If a trade was opened but its result cannot be reconstructed, it is still counted, with an unknown result.
 - Signals are excluded when the market is due to close within four hours or when its trading hours cannot be verified.
