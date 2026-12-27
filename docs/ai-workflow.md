@@ -1,6 +1,6 @@
 # Working with AI agents
 
-I am not a programmer. I used AI agents to write the code, the tests and the technical documentation for this experiment. This page explains how the work was divided and where to find real examples. Most of the linked files are in Italian and are kept as historical documents.
+I am not a programmer. I used AI agents to write the code, the tests and the technical documentation for this experiment. This page explains how the work was divided and where to find real examples. Most of the linked files are in Italian and are kept as historical documents. The [English guide](en/index.md) translates or summarizes the main ones.
 
 ## Who did what
 
