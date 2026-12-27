@@ -55,6 +55,3 @@ For seven final reviews, Claude Opus 5.6 and Astra 6.3 examined the same version
 
 Seven reviews are too few to say which model is better. The agent that judged the findings was also an Opus model, and errors missed by both reviewers are not counted. The [review log](research/prova-revisori.md) records each finding, its severity and the evidence.
 
-## What I would change
-
-The rules and documents grew too much. For a while, almost every retrospective added another check. [ADR 0029](adr/0029-meno-documenti-e-test-veloci-in-parallelo.md) records the decision to cut back.
