@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "forex-prediction"
+version = "0.1.0"
+description = "Primo esperimento EUR/USD: dai tick al Brier del riferimento storico"
+requires-python = ">=3.14"
+dependencies = [
+  "numpy==2.5.5",
+  "pyarrow==25.0.0",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "tzdata==2026.3",
+]
+
+[project.scripts]
+forex-issue2 = "forex_prediction.reconcile:main"
+
+[dependency-groups]
+dev = [
+    "diff-cover>=12.0.0",
+    "pytest>=9",
+    "pytest-cov>=7.1.0",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.17",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/forex_prediction"]
+
+[tool.ruff]
+# la forma la impone `ruff format`; 120 e non 88 perché docstring e messaggi in italiano restano lunghi
+line-length = 120
+
+[tool.ruff.lint]
+# errori veri (import inutilizzati, nomi non definiti, variabili morte), la lunghezza delle righe,
+# che il formattatore non accorcia in stringhe, commenti e docstring, l'ordine degli import (I),
+# i `pytest.raises` senza `match` su eccezioni generiche (PT011) e le funzioni con troppe istruzioni
+# (PLR0915, ADR 0011)
+select = ["E4", "E9", "E501", "F", "I", "PT011", "PLR0915"]
+
+[tool.ruff.lint.pylint]
+# 120 e non 50: le funzioni di gruppo di reconcile (ADR 0010) arrivano a 107 istruzioni;
+# la vecchia `default_stages`, da cui è nata l'issue #27, ne aveva 396 (ADR 0011)
+max-statements = 120
+
+[tool.pytest.ini_options]
+# --durations mostra i test più lenti a ogni esecuzione, così un test lento si vede subito
+addopts = "-ra --durations=5"
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+  "archive: richiede il dataset importato in data/eurusd",
+  "source: richiede anche l'archivio vecchio (FOREX_ARCHIVE_ROOT)",
+  "slow: addestra i modelli sul dataset del progetto; escluso con -m \"not slow\"",
+  "reconcile_twin: ripete sul dataset ciò che fa forex-issue2 reconcile; la verifica completa lo esclude",
+]

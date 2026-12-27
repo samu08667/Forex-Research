@@ -1,0 +1,11 @@
+
+data/
+*.parquet
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+artifacts/
+.pytest_cache/
+.coverage

@@ -1,0 +1,43 @@
+# Prova 1 di ADR 0030: condizioni del #58, ciascuna con il test che la difende.
+
+[[mutation]]
+name = "accuratezza del quinto più basso con i pareggi"
+file = "src/forex_prediction/calibration_tables.py"
+old = "_calls(s) & (fifths == 0)"
+new = "s.touch & s.defined & (fifths == 0)"
+tests = ["tests/test_calibration_tables.py::test_period_comparisons_leave_ties_out_of_the_fifths"]
+
+[[mutation]]
+name = "confronto 50/50 con le somme nulle"
+file = "src/forex_prediction/calibration_tables.py"
+old = "EVEN_DIRECTION - direction[m], found[m].touch & found[m].defined"
+new = "EVEN_DIRECTION - direction[m], found[m].touch"
+tests = ["tests/test_calibration_tables.py::test_period_comparisons_drop_an_empty_sum_from_both_sides"]
+
+[[mutation]]
+name = "quinti sempre per periodo"
+file = "src/forex_prediction/calibration_tables.py"
+old = "if len(scores.boundaries) > 2 else []"
+new = "if False else []"
+tests = ["tests/test_calibration_tables.py::test_period_comparisons_add_the_boundary_edges_with_several_boundaries"]
+
+[[mutation]]
+name = "conteggi del quinto senza il filtro del tocco"
+file = "src/forex_prediction/calibration_tables.py"
+old = "str(int((own & s.touch).sum()))"
+new = "str(int(own.sum()))"
+tests = ["tests/test_calibration_tables.py::test_fifth_table_reports_counts_accuracy_and_confidence_range"]
+
+[[mutation]]
+name = "classe vuota non saltata"
+file = "src/forex_prediction/calibration_tables.py"
+old = "if not own.any():"
+new = "if False:"
+tests = ["tests/test_calibration_tables.py::test_class_table_marks_sparse_groups"]
+
+[[mutation]]
+name = "gruppo vuoto senza controllo"
+file = "src/forex_prediction/calibration.py"
+old = "if first.any() and second.any() else"
+new = "if True else"
+tests = ["tests/test_calibration.py::test_empty_group_is_incomplete"]

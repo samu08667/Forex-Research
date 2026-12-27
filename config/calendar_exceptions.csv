@@ -1,0 +1,16 @@
+start_utc,end_utc,kind,source
+2023-12-22T21:25:59.657Z,2023-12-22T21:59:00Z,unverifiable,primo-esperimento.md «sei sedute parziali»: ultimo tick 21:25:59.657 fino alla chiusura ordinaria
+2023-12-29T21:25:55.702Z,2023-12-29T21:59:00Z,unverifiable,primo-esperimento.md «sei sedute parziali»: ultimo tick 21:25:55.702 fino alla chiusura ordinaria
+2024-03-29T19:55:58.031Z,2024-03-29T20:59:00Z,unverifiable,primo-esperimento.md «sei sedute parziali»: ultimo tick 19:55:58.031 fino alla chiusura ordinaria
+2024-04-28T21:01:00Z,2024-04-28T22:01:00.209Z,unverifiable,primo-esperimento.md «sei sedute parziali»: dalla riapertura ordinaria al primo tick 22:01:00.209
+2024-12-24T19:55:00Z,2024-12-24T22:00:00Z,unverifiable,primo-esperimento.md «sei sedute parziali»: ultimo tick 19:55:56.151
+2024-12-31T19:55:00Z,2024-12-31T22:00:00Z,unverifiable,primo-esperimento.md «sei sedute parziali»: ultimo tick 19:55:58.546
+2023-12-24T22:00:00Z,2023-12-25T22:00:00Z,unverifiable,primo-esperimento.md «quattro sedute festive»: 25 dicembre 2023 (giornata del server)
+2023-12-31T22:00:00Z,2024-01-01T22:00:00Z,unverifiable,primo-esperimento.md «quattro sedute festive»: 1 gennaio 2024 (giornata del server)
+2024-12-24T22:00:00Z,2024-12-25T22:00:00Z,unverifiable,primo-esperimento.md «quattro sedute festive»: 25 dicembre 2024 (giornata del server)
+2024-12-31T22:00:00Z,2025-01-01T22:00:00Z,documented,primo-esperimento.md «quattro sedute festive»: 1 gennaio 2025 (chiusura Forex confermata a consuntivo)
+2025-04-18T19:55:00Z,2025-04-18T20:59:00Z,documented,primo-esperimento.md «chiusura anticipata del 18 aprile 2025» (22:55 server)
+2025-12-24T19:55:00Z,2025-12-24T22:00:00Z,unverifiable,decisione dell'utente del 2026-12-08 (issue #12): ultimo tick 19:54:55.251
+2025-12-24T22:00:00Z,2025-12-25T22:00:00Z,documented,decisione dell'utente del 2026-12-08 (issue #12): 25 dicembre 2025 (giornata del server)
+2025-12-31T19:55:00Z,2025-12-31T22:00:00Z,unverifiable,decisione dell'utente del 2026-12-08 (issue #12): ultimo tick 19:54:58.336
+2025-12-31T22:00:00Z,2026-01-01T22:00:00Z,documented,decisione dell'utente del 2026-12-08 (issue #12): 1 gennaio 2026 (giornata del server)

@@ -1,0 +1,22 @@
+{
+  "models": [
+    {"key": "logistic", "family": "logistic", "version": "base", "role": "candidate",
+     "features": ["m15_change", "m15_range", "distance", "sydney", "tokyo", "london", "newyork"],
+     "parameters": {"c": 0.1}},
+    {"key": "boosting", "family": "boosting", "version": "base", "role": "candidate",
+     "features": ["m15_change", "m15_range", "distance", "sydney", "tokyo", "london", "newyork"],
+     "parameters": {"depth": 2, "n_estimators": 50}},
+    {"key": "mlp", "family": "mlp", "version": "base", "role": "candidate",
+     "features": ["m15_change", "m15_range", "distance", "sydney", "tokyo", "london", "newyork"],
+     "parameters": {"hidden": 8, "epochs": 25}},
+    {"key": "logistic trend", "family": "logistic", "version": "trend", "role": "trend_difference",
+     "features": ["m15_change", "m15_range", "distance", "sydney", "tokyo", "london", "newyork", "h4_trend", "daily_trend"],
+     "parameters": {"c": 0.1}},
+    {"key": "boosting trend", "family": "boosting", "version": "trend", "role": "secondary",
+     "features": ["m15_change", "m15_range", "distance", "sydney", "tokyo", "london", "newyork", "h4_trend", "daily_trend"],
+     "parameters": {"depth": 3, "n_estimators": 50}},
+    {"key": "mlp trend", "family": "mlp", "version": "trend", "role": "secondary",
+     "features": ["m15_change", "m15_range", "distance", "sydney", "tokyo", "london", "newyork", "h4_trend", "daily_trend"],
+     "parameters": {"hidden": 8, "epochs": 10}}
+  ]
+}

@@ -1,0 +1,1 @@
+"""Primo esperimento EUR/USD."""

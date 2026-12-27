@@ -1,0 +1,2 @@
+valid_from_utc,volume_min,volume_max,volume_step,source
+2023-04-03T00:00:00Z,0.01,100,0.01,"symbol_info di un server demo UK del broker 2026-07-25: volume_min 0.01, volume_max 100, volume_step 0.01; applicata a tutto il periodo come ipotesi del backtest (ADR 0008)"

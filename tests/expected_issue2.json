@@ -1,0 +1,359 @@
+{
+  "ticks_dev": 62775932,
+  "partitions": {"utc_plus_2": 264, "utc_plus_3": 596, "with_ticks": 860},
+  "grid": {"windows": 48032, "grid_dev": 45864, "pre_validation": 25516, "grid_quarters": [5148, 5138, 4924, 5138]},
+  "reconciliation": {
+    "candidates": 20348,
+    "calendar": [0, 172, 4, 0],
+    "h4": [338, 330, 318, 338],
+    "m15": [0, 0, 0, 4],
+    "admitted": [4810, 4636, 4602, 4796]
+  },
+  "outcomes": [[1259, 1302, 2249], [1292, 1363, 1981], [1354, 1107, 2141], [1110, 1134, 2552]],
+  "training": {
+    "n": [23649, 28459, 33105, 37697],
+    "counts": [[5947, 6271, 11431], [7206, 7573, 13680], [8498, 8936, 15671], [9852, 10043, 17802]],
+    "pending": [10, 10, 0, 10]
+  },
+  "brier": {"q1": 0.63998, "total": 0.63775, "signals": 18844},
+  "windows": {
+    "usable_by_period": [27201, 5214, 5029, 4984, 5199],
+    "insufficient_by_period": [53, 0, 0, 0, 4],
+    "documented": 83,
+    "unverifiable": 265,
+    "insufficient": 57,
+    "usable": 47627
+  },
+  "bars": {"broker_only": 41, "ticks_only": 3, "discordant": 9},
+  "sessions": {"sydney": [1818, 1320, 1478, 1884], "tokyo": [2088, 1932, 1932, 2092], "london": [2340, 2260, 2196, 2304], "newyork": [1280, 1204, 1236, 1260]},
+  "examples": {
+    "aug5": {"h4_missing_utc": "2024-08-05 03:45:00", "signal_utc": "2024-08-05 04:00:00", "h4_pips": 20.10, "expiry_utc": "2024-08-05 08:00:00"},
+    "apr29": {"signal_utc": "2024-04-29 04:00:00", "h4_pips": 9.25, "m15_signal_utc": "2024-04-28 23:30:00", "m15_change_pips": 1.40, "skipped_utc": "2024-04-28 23:15:00"},
+    "may14": {"signal_utc": "2024-05-14 16:00:00", "h4_pips": 25.80, "m15_change_pips": 0.60, "m15_range_pips": 6.45, "daily_pips": -12.05, "daily_since_utc": "2024-05-11 00:00:00"}
+  },
+  "daily_retained": {"scheduled": [806, 806, 806, 806], "gap": [0, 124, 0, 0]},
+  "trend_suspended": {"signals": 124, "days": ["2023-12-26", "2024-01-02"]},
+  "training_trend": {"n": [23525, 28335, 32981, 37573],
+                     "counts": [[5933, 6241, 11351], [7192, 7543, 13600], [8484, 8906, 15591], [9838, 10013, 17722]]},
+  "logistic": {"brier": {"base": [0.58262, 0.58270, 0.58271], "trend": [0.58305, 0.58313, 0.58314]},
+               "selected_c": {"base": 0.1, "trend": 0.1}},
+  "boosting": {"brier": {"base": [[0.58594, 0.58893, 0.60170], [0.58720, 0.59197, 0.60924], [0.58866, 0.59723, 0.61712]],
+                         "trend": [[0.58706, 0.58548, 0.59608], [0.58309, 0.58818, 0.59966], [0.58364, 0.59370, 0.61251]]},
+               "selected": {"base": [2, 50], "trend": [3, 50]}},
+  "mlp": {"epochs": {"base": {"8": [10, 25, 50], "16": [10, 25, 50]}, "trend": {"8": [10, 25, 50], "16": [10, 25, 50]}},
+          "brier": {"base": {"8": [0.58111, 0.57974, 0.58023], "16": [0.58269, 0.58734, 0.58819]},
+                    "trend": {"8": [0.57537, 0.57591, 0.57648], "16": [0.57907, 0.57966, 0.57921]}},
+          "selected": {"base": [8, 25], "trend": [8, 10]}},
+  "trade": {"expiry_mean": {"base": [[0.0464, 11431, 11431, 66], [0.0675, 13680, 13680, 79], [0.0387, 15671, 15671, 92],
+                                     [-0.0063, 17802, 17802, 105]],
+                            "trend": [[0.0482, 11351, 11351, 66], [0.0691, 13600, 13600, 79], [0.0400, 15591, 15591, 92],
+                                      [-0.0054, 17722, 17722, 105]]},
+            "forced": {"long": {"entered": 18844, "expired": 0, "skipped_order": 0, "no_quote": 0, "upper": 5015,
+                                "lower": 4906, "expiry": 8923, "unknown": 0, "prudential": 0, "rollover": 0,
+                                "mean_net_pips": -0.5151},
+                       "short": {"entered": 18844, "expired": 0, "skipped_order": 0, "no_quote": 0, "upper": 5015,
+                                 "lower": 4906, "expiry": 8923, "unknown": 0, "prudential": 0, "rollover": 0,
+                                 "mean_net_pips": -0.8650}}},
+  "account": {"long": {"one_lot_entered": 18844, "account_entered": 17262, "both": 17262, "one_lot_only": 1582,
+                       "account_only": 0, "volume_unverifiable": 0, "risk": 1582, "margin_insufficient": 0,
+                       "order_dependent": 0, "volume_min_c": 3, "volume_median_c": 5, "volume_max_c": 9,
+                       "loss_min_eur": 9.0, "loss_max_eur": 10.9999, "known": 17262, "unknown": 0,
+                       "losses_over_limit": 248, "mean_net_eur": -0.2811},
+              "short": {"one_lot_entered": 18844, "account_entered": 17133, "both": 17133, "one_lot_only": 1711,
+                        "account_only": 0, "volume_unverifiable": 0, "risk": 1711, "margin_insufficient": 0,
+                        "order_dependent": 0, "volume_min_c": 2, "volume_median_c": 5, "volume_max_c": 16,
+                        "loss_min_eur": 9.0, "loss_max_eur": 10.9994, "known": 17133, "unknown": 0,
+                        "losses_over_limit": 210, "mean_net_eur": -0.3991}},
+  "trend_choice": {"blocks": {"1": [14, 14, 14, 14], "2": [7, 7, 7, 7], "4": [4, 4, 4, 4]},
+                   "checks": [[1, 0.2744, 0.3745, 10000, "indipendente", []]],
+                   "durations": [1],
+                   "persists_at_max": false,
+                   "intervals": {"logistic": [[1, -0.00043, -0.00156, 0.00061, 0]],
+                                 "boosting": [[1, 0.00285, -0.00053, 0.00639, 0]],
+                                 "mlp": [[1, 0.00437, -0.00037, 0.00988, 0]]},
+                   "chosen": {"logistic": "base", "boosting": "base", "mlp": "base"},
+                   "notes": {"logistic": [false, false], "boosting": [false, false], "mlp": [false, false]}},
+  "replay": {
+    "accepted": [["2025-06-04 21:30:00", "reasons", "", "0", "4"]],
+    "counts": {
+      "sample": {"quarter_start": 4, "h4_boundary": 8, "day_boundary": 4, "weekly_reopen": 12, "dst": 17, "documented_gap": 18},
+      "instants": 57,
+      "admitted": 40,
+      "choices": {
+        "logistic": {"long": 0, "short": 6, "none": 34},
+        "boosting": {"long": 6, "short": 9, "none": 25},
+        "mlp": {"long": 5, "short": 10, "none": 25},
+        "boosting trend": {"long": 7, "short": 10, "none": 23},
+        "mlp trend": {"long": 1, "short": 6, "none": 33}
+      },
+      "entries": {
+        "logistic": {"ENTERED": 6, "NO_CHOICE": 34},
+        "boosting": {"ENTERED": 15, "NO_CHOICE": 25},
+        "mlp": {"ENTERED": 15, "NO_CHOICE": 25},
+        "boosting trend": {"ENTERED": 17, "NO_CHOICE": 23},
+        "mlp trend": {"ENTERED": 7, "NO_CHOICE": 33}
+      }
+    }
+  },
+  "simulations": {
+    "logistic": {
+      "one_lot": {"quarters": [[194, 194, 0, -1.078], [320, 320, 0, -0.7198], [201, 201, 0, -1.2047], [139, 139, 0, -1.2788]], "total": [854, 854, 0, -1.0063]},
+      "account": {"quarters": [[194, 194, 0, -1.078], [299, 299, 0, -1.2136], [163, 163, 0, -1.6711], [120, 120, 0, -0.3252]], "total": [776, 776, 0, -1.1384], "unverified_balance": 0, "losses_over_limit": 10, "balance_eur": 566.43},
+      "comparison": {"quarters": [[194, 0, 0], [281, 39, 18], [157, 44, 6], [117, 22, 3]], "total": [749, 105, 27], "reasons": {"account": {"POSITION_OPEN": 11, "RISK": 94}, "one_lot": {"POSITION_OPEN": 27}}},
+      "expiry_notes": ["", "", "", ""]
+    },
+    "boosting": {
+      "one_lot": {"quarters": [[236, 236, 0, -1.633], [321, 321, 0, -0.1159], [360, 360, 0, -0.7194], [350, 350, 0, 1.0831]], "total": [1267, 1267, 0, -0.2387]},
+      "account": {"quarters": [[236, 236, 0, -1.6329], [305, 305, 0, -0.2218], [320, 320, 0, -1.18], [315, 315, 0, 0.8445]], "total": [1176, 1176, 0, -0.4801], "unverified_balance": 0, "losses_over_limit": 19, "balance_eur": 607.92},
+      "comparison": {"quarters": [[236, 0, 0], [255, 66, 50], [305, 55, 15], [283, 67, 32]], "total": [1079, 188, 97], "reasons": {"account": {"POSITION_OPEN": 60, "RISK": 128}, "one_lot": {"POSITION_OPEN": 97}}},
+      "expiry_notes": ["", "", "", ""]
+    },
+    "mlp": {
+      "one_lot": {"quarters": [[331, 331, 0, -2.3873], [365, 365, 0, 0.058], [424, 424, 0, -2.1288], [284, 284, 0, -1.3618]], "total": [1404, 1404, 0, -1.4661]},
+      "account": {"quarters": [[331, 331, 0, -2.3874], [346, 346, 0, -0.0373], [293, 293, 0, -2.2846], [43, 43, 0, -2.6793]], "total": [1013, 1013, 0, -1.5674], "unverified_balance": 0, "losses_over_limit": 14, "balance_eur": 125.48},
+      "comparison": {"quarters": [[331, 0, 0], [319, 46, 27], [274, 150, 19], [34, 250, 9]], "total": [958, 446, 55], "reasons": {"account": {"POSITION_OPEN": 30, "RISK": 132, "MARGIN_INSUFFICIENT": 284}, "one_lot": {"POSITION_OPEN": 55}}},
+      "expiry_notes": ["", "", "", ""]
+    }
+  },
+  "pip_blocks": {
+    "blocks": {"1": [14, 14, 14, 14], "2": [7, 7, 7, 7], "4": [4, 4, 4, 4]},
+    "checks": [[1, 0.1739, 0.3566, 10000, "indipendente", []]],
+    "durations": [1],
+    "persists_at_max": false,
+    "intervals": {
+      "logistic one_lot": [[1, -1.0063, -2.0183, 0.0844, 0]],
+      "logistic account": [[1, -1.1384, -2.2279, 0.0445, 0]],
+      "boosting one_lot": [[1, -0.2387, -1.3046, 0.8656, 0]],
+      "boosting account": [[1, -0.4801, -1.6119, 0.7144, 0]],
+      "mlp one_lot": [[1, -1.4661, -2.3481, -0.5705, 0]],
+      "mlp account": [[1, -1.5674, -2.6698, -0.4294, 0]]
+    },
+    "weeks": {
+      "logistic one_lot": [854, 55],
+      "logistic account": [776, 55],
+      "boosting one_lot": [1267, 54],
+      "boosting account": [1176, 54],
+      "mlp one_lot": [1404, 55],
+      "mlp account": [1013, 44]
+    },
+    "total_weeks": 56
+  },
+  "predictive_signals": {
+    "reasons": {"grid": 10208, "calendar": 172, "h4": 668, "m15": 0, "threshold": 0, "admitted": 9368},
+    "calendar": {"documented": 156, "unverifiable": 16, "empty_bars": 0},
+    "counts": {"evaluable": 9368, "outcomes": [2370, 2411, 4587], "indeterminate": 0, "first_quote": 0, "first_quote_share": 0.0},
+    "training": {"n": 42503, "counts": [10962, 11177, 20364], "pending": 10}
+  },
+  "predictive_ranking": {
+    "brier": {
+      "logistic": 0.58344,
+      "boosting": 0.58292,
+      "mlp": 0.58059,
+      "logistic trend": 0.58303,
+      "boosting trend": 0.57994,
+      "mlp trend": 0.57913,
+      "reference": 0.63017,
+      "band reference": 0.57609
+    },
+    "contributions": {
+      "logistic": [0.1809, 0.18374, 0.2188],
+      "boosting": [0.18075, 0.1844, 0.21777],
+      "mlp": [0.18032, 0.18358, 0.2167],
+      "logistic trend": [0.18086, 0.18377, 0.21841],
+      "boosting trend": [0.18066, 0.1837, 0.21558],
+      "mlp trend": [0.18037, 0.18301, 0.21575],
+      "reference": [0.18901, 0.19116, 0.25],
+      "band reference": [0.17816, 0.184, 0.21393]
+    },
+    "ranking": [[1, "mlp"], [2, "boosting"], [3, "logistic"]],
+    "advantages": {
+      "logistic": [[1, 0.04674, 0.03499, 0.05782, 0]],
+      "boosting": [[1, 0.04726, 0.03736, 0.05692, 0]],
+      "mlp": [[1, 0.04958, 0.03748, 0.0618, 0]]
+    },
+    "secondary": {
+      "boosting trend": [[1, 0.00298, 0.00056, 0.00535, 0]],
+      "mlp trend": [[1, 0.00147, -0.00249, 0.00568, 0]]
+    },
+    "readings": {
+      "logistic": ["vantaggio supportato"],
+      "boosting": ["vantaggio supportato"],
+      "mlp": ["vantaggio supportato"],
+      "boosting trend": ["trend supportato"],
+      "mlp trend": ["inconcludente"]
+    },
+    "trend_differences": {"logistic": 0.0004, "boosting": 0.00298, "mlp": 0.00147},
+    "blocks": {"1": [27]}
+  },
+  "economic_signals": {
+    "admitted": 9250,
+    "first_last": ["2026-02-02T04:00:00+00:00", "2026-07-28T16:45:00+00:00"],
+    "outcomes": [2123, 2397, 4730, 0],
+    "reasons": {"grid": 9906, "calendar": 0, "h4": 656, "m15": 0, "threshold": 0, "admitted": 9250},
+    "calendar": {"documented": 0, "unverifiable": 0, "empty_bars": 0},
+    "counts": {
+      "evaluable": 9250,
+      "outcomes": [2123, 2397, 4730],
+      "indeterminate": 0,
+      "first_quote": 0,
+      "first_quote_share": 0.0
+    },
+    "training": {"n": 51881, "counts": [13332, 13588, 24961], "pending": 0},
+    "models": {
+      "logistic": ["logistic", "base", 51881, 9250],
+      "boosting": ["boosting", "base", 51881, 9250],
+      "mlp": ["mlp", "base", 51881, 9250]
+    }
+  },
+  "economic_simulations": {
+    "logistic": {
+      "one_lot": {"total": [6, 6, 0, -7.3694]},
+      "account": {
+        "total": [5, 5, 0, -3.6513],
+        "unverified_balance": 0,
+        "losses_over_limit": 1,
+        "balance_eur": 985.8
+      },
+      "comparison": {"total": [5, 1, 0], "reasons": {"account": {"RISK": 1}, "one_lot": {}}},
+      "expiry_note": "",
+      "commissions": {"one_lot_pips": 3.6162, "account_eur": 1.28},
+      "rollovers": {"one_lot": [0, 0], "account": [0, 0]}
+    },
+    "boosting": {
+      "one_lot": {"total": [271, 271, 0, 1.0549]},
+      "account": {
+        "total": [266, 266, 0, 0.9474],
+        "unverified_balance": 0,
+        "losses_over_limit": 1,
+        "balance_eur": 1113.39
+      },
+      "comparison": {
+        "total": [260, 11, 6],
+        "reasons": {"account": {"POSITION_OPEN": 5, "RISK": 6}, "one_lot": {"POSITION_OPEN": 6}}
+      },
+      "expiry_note": "",
+      "commissions": {"one_lot_pips": 164.0157, "account_eur": 76.96},
+      "rollovers": {"one_lot": [0, 0], "account": [0, 0]}
+    },
+    "mlp": {
+      "one_lot": {"total": [212, 212, 0, 0.042]},
+      "account": {
+        "total": [206, 206, 0, -0.177],
+        "unverified_balance": 0,
+        "losses_over_limit": 1,
+        "balance_eur": 1021.11
+      },
+      "comparison": {
+        "total": [204, 8, 2],
+        "reasons": {"account": {"RISK": 8}, "one_lot": {"POSITION_OPEN": 2}}
+      },
+      "expiry_note": "",
+      "commissions": {"one_lot_pips": 128.0033, "account_eur": 64.54},
+      "rollovers": {"one_lot": [0, 0], "account": [0, 0]}
+    }
+  },
+  "economic_drawdowns": {
+    "logistic one_lot": {
+      "pips": [74.703, "2026-03-05 19:55:19", "2026-03-25 09:48:15", "ancora aperto", 3481.0608, false],
+      "uncovered": [0, 0.0]
+    },
+    "logistic account": {
+      "eur": [22.53, "2026-03-05 19:55:19", "2026-03-25 09:48:15", "ancora aperto", 3481.0608, false],
+      "percent": [2.2364, "2026-03-05 19:55:19", "2026-03-25 09:48:15", "ancora aperto", 3481.0608, false],
+      "uncovered": [0, 0.0]
+    },
+    "boosting one_lot": {
+      "pips": [202.8355, "2026-03-23 11:46:37", "2026-03-30 15:15:34", "2026-04-10 09:19:45", 429.5522, false],
+      "uncovered": [0, 0.0]
+    },
+    "boosting account": {
+      "eur": [76.98, "2026-03-23 13:00:25", "2026-03-30 15:15:34", "2026-04-10 13:24:21", 432.3989, false],
+      "percent": [7.1931, "2026-03-03 17:34:29", "2026-03-10 09:45:46", "2026-03-13 09:44:42", 232.1703, false],
+      "uncovered": [0, 0.0]
+    },
+    "mlp one_lot": {
+      "pips": [376.9084, "2026-03-02 08:02:15", "2026-03-30 18:37:04", "ancora aperto", 3564.9454, false],
+      "uncovered": [0, 0.0]
+    },
+    "mlp account": {
+      "eur": [180.5, "2026-03-02 08:02:15", "2026-04-07 22:32:53", "2026-06-17 18:00:01", 2577.9628, false],
+      "percent": [17.6972, "2026-03-02 08:02:15", "2026-04-07 22:32:53", "2026-06-17 18:00:01", 2577.9628, false],
+      "uncovered": [0, 0.0]
+    }
+  },
+  "economic_criteria": {
+    "first_ranked": ["mlp"],
+    "intervals": {
+      "logistic one_lot": [[1, -7.3694, -18.5087, 7.699, 145]],
+      "logistic account": [[1, -3.6513, -18.5184, 7.7221, 145]],
+      "boosting one_lot": [[1, 1.0549, -1.4238, 3.2939, 0]],
+      "boosting account": [[1, 0.9474, -1.4726, 3.1105, 0]],
+      "mlp one_lot": [[1, 0.042, -2.3693, 2.4965, 0]],
+      "mlp account": [[1, -0.177, -2.7543, 2.4058, 0]]
+    },
+    "weeks": {
+      "logistic one_lot": [6, 4],
+      "logistic account": [5, 4],
+      "boosting one_lot": [271, 25],
+      "boosting account": [266, 25],
+      "mlp one_lot": [212, 26],
+      "mlp account": [206, 26]
+    },
+    "total_weeks": 26,
+    "criteria": {"mlp": ["non soddisfatto", 26, 212, 11, -265.4051, "non soddisfatto"]}
+  },
+  "replay_predictive": {
+    "accepted": [],
+    "gap_admitted": [],
+    "counts": {
+      "sample": {"quarter_start": 1, "h4_boundary": 2, "day_boundary": 1, "weekly_reopen": 3, "dst": 8, "documented_gap": 8},
+      "instants": 22,
+      "admitted": 16,
+      "choices": {
+        "logistic": {"long": 0, "short": 0, "none": 16},
+        "boosting": {"long": 0, "short": 0, "none": 16},
+        "mlp": {"long": 0, "short": 0, "none": 16},
+        "logistic trend": {"long": 1, "short": 0, "none": 15},
+        "boosting trend": {"long": 0, "short": 2, "none": 14},
+        "mlp trend": {"long": 1, "short": 0, "none": 15}
+      },
+      "entries": {
+        "logistic": {"NO_CHOICE": 16},
+        "boosting": {"NO_CHOICE": 16},
+        "mlp": {"NO_CHOICE": 16},
+        "logistic trend": {"ENTERED": 1, "NO_CHOICE": 15},
+        "boosting trend": {"ENTERED": 2, "NO_CHOICE": 14},
+        "mlp trend": {"ENTERED": 1, "NO_CHOICE": 15}
+      },
+      "gap_scanned": 0
+    }
+  },
+  "replay_economic": {
+    "accepted": [],
+    "gap_admitted": [],
+    "counts": {
+      "sample": {"quarter_start": 1, "h4_boundary": 2, "day_boundary": 1, "weekly_reopen": 3, "dst": 8, "documented_gap": 0},
+      "instants": 13,
+      "admitted": 11,
+      "choices": {
+        "logistic": {"long": 0, "short": 0, "none": 11},
+        "boosting": {"long": 3, "short": 0, "none": 8},
+        "mlp": {"long": 0, "short": 1, "none": 10}
+      },
+      "entries": {
+        "logistic": {"NO_CHOICE": 11},
+        "boosting": {"ENTERED": 3, "NO_CHOICE": 8},
+        "mlp": {"ENTERED": 1, "NO_CHOICE": 10}
+      },
+      "gap_scanned": 0
+    }
+  },
+  "experiment": {
+    "totals": {"grid": 20348, "calendar": 176, "h4": 1324, "m15": 4, "admitted": 18844, "outcomes": [5015, 4906, 8923]},
+    "h4_split": {"after_weekend": 1280, "holidays": 44, "not_sun_mon": 0},
+    "m15_days": ["2025-06-04"],
+    "boundary_problems": 0,
+    "cases": {"first_quote_predictive": 0, "first_quote_economic": 0, "risk_skips": 1669, "margin_skips": 1435, "unknown": 0},
+    "summary": {"ranking": [[1, "mlp"], [2, "boosting"], [3, "logistic"]], "predictive": "favorevole", "economic": "sfavorevole"}
+  }
+}

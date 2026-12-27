@@ -1,0 +1,23 @@
+#!/bin/sh
+# Prima del push: lint, forma e test veloci (senza dataset né archivio); la CI su GitHub esegue gli stessi comandi.
+# Attivazione: git config core.hooksPath .githooks
+# I test `archive` e `source` e `forex-issue2 reconcile` restano alla verifica di chiusura (scripts/verifica_chiusura.ps1, ADR 0024).
+set -e
+# Git passa su stdin una riga per ref: ref locale, SHA locale, ref remoto, SHA remoto. Lo SHA locale di una
+# cancellazione è fatto di soli zeri: se il push contiene solo cancellazioni non c'è codice da controllare.
+deletions=0
+others=0
+while read -r _ local_sha _; do
+    case "$local_sha" in
+        "" | *[!0]*) others=1 ;;
+        *) deletions=1 ;;
+    esac
+done
+if [ "$deletions" = 1 ] && [ "$others" = 0 ]; then
+    exit 0
+fi
+# Da un worktree git passa all'hook GIT_DIR: senza questa riga i repository finti dei test scrivono in quello vero.
+unset $(git rev-parse --local-env-vars)
+uv run ruff check .
+uv run ruff format --check .
+uv run pytest -q -n 4 --dist loadgroup --no-loadscope-reorder -m "not archive and not source"

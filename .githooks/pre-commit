@@ -1,0 +1,15 @@
+#!/bin/sh
+# Prima del commit: forma dei file Python e Markdown nello staging (ruff formatta anche i blocchi
+# di codice dei piani in docs/superpowers/plans) e citazioni della specifica (un secondo). Il resto dei
+# controlli è nell'hook pre-push.
+set -e
+files=$(git diff --cached --name-only --diff-filter=ACM -- '*.py' '*.md')
+[ -z "$files" ] && exit 0
+echo "$files" | xargs uv run ruff format --check || {
+    echo "Correggi con: uv run ruff format <file>, poi ripeti git add." >&2
+    exit 1
+}
+uv run pytest -q -p no:cacheprovider tests/test_spec_citations.py || {
+    echo "Citazione della specifica rotta: frammento sulla riga citata, citazione su una riga sola (ADR 0013)." >&2
+    exit 1
+}

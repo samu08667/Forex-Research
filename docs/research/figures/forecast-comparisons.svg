@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="388" viewBox="0 0 960 388" role="img" aria-labelledby="title description">
+<title id="title">MLP performance relative to four forecasts</title>
+<desc id="description">Comparator Brier minus MLP Brier, with 95% weekly block intervals for 9,368 forecasts. Positive values favor the MLP.</desc>
+<rect width="960" height="388" rx="12" fill="#f7fafb"/>
+<g font-family="Arial, sans-serif" fill="#15334c">
+<text x="30" y="40" text-anchor="start" font-size="28" fill="#15334c" font-weight="bold">How did the MLP compare?</text>
+<text x="30" y="70" text-anchor="start" font-size="19" fill="#435d70" font-weight="normal">9,368 forecasts   /   Difference in Brier score with 95% intervals</text>
+<text x="30" y="112" text-anchor="start" font-size="17" fill="#435d70" font-weight="bold">Comparator</text>
+<text x="430" y="112" text-anchor="start" font-size="17" fill="#006d65" font-weight="bold">Lower error for MLP  →</text>
+<text x="928" y="112" text-anchor="end" font-size="17" fill="#435d70" font-weight="bold">Difference</text>
+<path d="M30 123 L930 123" stroke="#ccd8df" stroke-width="1"/>
+<path d="M314 131 L314 335" stroke="#ccd8df" stroke-width="1"/>
+<text x="314" y="363" text-anchor="middle" font-size="17" fill="#435d70" font-weight="normal">−0.02</text>
+<path d="M430 131 L430 335" stroke="#15334c" stroke-width="2"/>
+<text x="430" y="363" text-anchor="middle" font-size="17" fill="#435d70" font-weight="normal">0</text>
+<path d="M546 131 L546 335" stroke="#ccd8df" stroke-width="1"/>
+<text x="546" y="363" text-anchor="middle" font-size="17" fill="#435d70" font-weight="normal">+0.02</text>
+<path d="M662 131 L662 335" stroke="#ccd8df" stroke-width="1"/>
+<text x="662" y="363" text-anchor="middle" font-size="17" fill="#435d70" font-weight="normal">+0.04</text>
+<path d="M778 131 L778 335" stroke="#ccd8df" stroke-width="1"/>
+<text x="778" y="363" text-anchor="middle" font-size="17" fill="#435d70" font-weight="normal">+0.06</text>
+<text x="30" y="163" text-anchor="start" font-size="20" fill="#15334c" font-weight="bold">Overall history</text>
+<path d="M647.4 156 L788.4 156" stroke="#006d65" stroke-width="4"/>
+<path d="M647.4 149 L647.4 163" stroke="#006d65" stroke-width="2"/>
+<path d="M788.4 149 L788.4 163" stroke="#006d65" stroke-width="2"/>
+<circle cx="717.6" cy="156" r="8" fill="#006d65" stroke="#fff" stroke-width="2"/>
+<text x="928" y="163" text-anchor="end" font-size="20" fill="#006d65" font-weight="bold">+0.04958</text>
+<text x="30" y="215" text-anchor="start" font-size="20" fill="#15334c" font-weight="normal">Time bands</text>
+<path d="M331.8 208 L498.2 208" stroke="#435d70" stroke-width="4"/>
+<path d="M331.8 201 L331.8 215" stroke="#435d70" stroke-width="2"/>
+<path d="M498.2 201 L498.2 215" stroke="#435d70" stroke-width="2"/>
+<circle cx="403.8" cy="208" r="8" fill="#435d70" stroke="#fff" stroke-width="2"/>
+<text x="928" y="215" text-anchor="end" font-size="20" fill="#435d70" font-weight="bold">−0.00451</text>
+<text x="30" y="267" text-anchor="start" font-size="20" fill="#15334c" font-weight="normal">Gradient boosting</text>
+<path d="M413.1 260 L479.1 260" stroke="#435d70" stroke-width="4"/>
+<path d="M413.1 253 L413.1 267" stroke="#435d70" stroke-width="2"/>
+<path d="M479.1 253 L479.1 267" stroke="#435d70" stroke-width="2"/>
+<circle cx="443.5" cy="260" r="8" fill="#435d70" stroke="#fff" stroke-width="2"/>
+<text x="928" y="267" text-anchor="end" font-size="20" fill="#435d70" font-weight="bold">+0.00233</text>
+<text x="30" y="319" text-anchor="start" font-size="20" fill="#15334c" font-weight="normal">Logistic regression</text>
+<path d="M423.3 312 L470.5 312" stroke="#435d70" stroke-width="4"/>
+<path d="M423.3 305 L423.3 319" stroke="#435d70" stroke-width="2"/>
+<path d="M470.5 305 L470.5 319" stroke="#435d70" stroke-width="2"/>
+<circle cx="446.5" cy="312" r="8" fill="#435d70" stroke="#fff" stroke-width="2"/>
+<text x="928" y="319" text-anchor="end" font-size="20" fill="#435d70" font-weight="bold">+0.00285</text>
+</g>
+</svg>

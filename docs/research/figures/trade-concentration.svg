@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="476" viewBox="0 0 840 476" role="img" aria-labelledby="title description">
+<title id="title">How much did the largest gains contribute?</title>
+<desc id="description">Total net pips at one lot over 26 weeks. The MLP earned 8.90 pips and gradient boosting earned 285.88. Removing the best 5% of trades left losses of 265.41 and 73.21 pips respectively.</desc>
+<rect width="840" height="476" rx="12" fill="#f7fafb"/>
+<g font-family="Arial, sans-serif" fill="#15334c">
+<text x="26" y="41" font-size="29" font-weight="bold">How much did the largest gains contribute?</text>
+<text x="26" y="73" font-size="21" fill="#435d70">One fixed lot over 26 weeks</text>
+<text x="812" y="73" text-anchor="end" font-size="20" font-weight="bold">Net pips</text>
+<g text-anchor="middle" font-size="19" fill="#435d70">
+<path d="M233 97 V420" stroke="#ccd8df" stroke-width="1"/>
+<text x="233" y="452">−300</text>
+<path d="M311 97 V420" stroke="#ccd8df" stroke-width="1"/>
+<text x="311" y="452">−200</text>
+<path d="M389 97 V420" stroke="#ccd8df" stroke-width="1"/>
+<text x="389" y="452">−100</text>
+<path d="M467 97 V420" stroke="#15334c" stroke-width="2"/>
+<text x="467" y="452">0</text>
+<path d="M545 97 V420" stroke="#ccd8df" stroke-width="1"/>
+<text x="545" y="452">+100</text>
+<path d="M623 97 V420" stroke="#ccd8df" stroke-width="1"/>
+<text x="623" y="452">+200</text>
+<path d="M701 97 V420" stroke="#ccd8df" stroke-width="1"/>
+<text x="701" y="452">+300</text>
+</g>
+<path d="M26 257 H814" stroke="#ccd8df"/>
+<g font-size="23" font-weight="bold">
+<text x="26" y="117">MLP</text>
+<text x="26" y="286">Gradient boosting</text>
+</g>
+<text x="26" y="155" font-size="21" fill="#435d70">All 212 trades</text>
+<path d="M467 148 H473.94" stroke="#006d65" stroke-width="16"/>
+<text x="812" y="155" text-anchor="end" font-size="23" fill="#006d65" font-weight="bold">+8.90</text>
+<text x="26" y="194" font-size="21" fill="#435d70">Without best trade</text>
+<path d="M467 187 H453.73" stroke="#a34322" stroke-width="16"/>
+<text x="812" y="194" text-anchor="end" font-size="23" fill="#a34322" font-weight="bold">−17.01</text>
+<text x="26" y="233" font-size="21" fill="#435d70">Without best 11</text>
+<path d="M467 226 H259.98" stroke="#a34322" stroke-width="16"/>
+<text x="812" y="233" text-anchor="end" font-size="23" fill="#a34322" font-weight="bold">−265.41</text>
+<text x="26" y="324" font-size="21" fill="#435d70">All 271 trades</text>
+<path d="M467 317 H689.99" stroke="#006d65" stroke-width="16"/>
+<text x="812" y="324" text-anchor="end" font-size="23" fill="#006d65" font-weight="bold">+285.88</text>
+<text x="26" y="363" font-size="21" fill="#435d70">Without best trade</text>
+<path d="M467 356 H668.61" stroke="#006d65" stroke-width="16"/>
+<text x="812" y="363" text-anchor="end" font-size="23" fill="#006d65" font-weight="bold">+258.48</text>
+<text x="26" y="402" font-size="21" fill="#435d70">Without best 14</text>
+<path d="M467 395 H409.90" stroke="#a34322" stroke-width="16"/>
+<text x="812" y="402" text-anchor="end" font-size="23" fill="#a34322" font-weight="bold">−73.21</text>
+</g>
+</svg>
